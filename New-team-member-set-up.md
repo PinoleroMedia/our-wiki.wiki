@@ -1,5 +1,11 @@
 # New member tasks
 
+## Users/Accounts needed
+1. [Github user](https://github.com)
+2. [Bitbucket user](https://bitbucket.org/)  
+3. [Microsoft account]()  **You can register and account with gmail account if you dont want to create a hotmail or outlook account but if you already have an outlook or hotmail email you already have a microsoft account**
+4. For the rest of services you will recieve an invitation from one of the pinolero media admin 
+
 ## Directories
 We recommend you create two separete directories one for your repos and another one for your virtual envs we role like this:
 ![Directory structure example](http://s11.postimg.org/oso4oqolf/Screenshot_3.png)
