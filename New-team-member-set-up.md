@@ -26,6 +26,9 @@ We recommend you create two separete directories one for your repos and another 
 2. Install [virtualenv](https://virtualenv.pypa.io/en/latest/installation.html)
 3. Install [virtualenv wrapper](https://virtualenvwrapper.readthedocs.org/en/latest/install.html)  if you use windows use this [link](https://github.com/davidmarble/virtualenvwrapper-win/)
 
+## For .Net projects
+1. Install [visual studio community edition](https://www.visualstudio.com/)
+
 ##Pinolero Media Admin task
 
 ## Services
@@ -34,3 +37,4 @@ We recommend you create two separete directories one for your repos and another 
 3. Add new team member to visual studio online (add user to relevant projects)
 4. Add new team member to github team
 5. Add new team member to bitbucket team
+6. Add an email account for new team member
