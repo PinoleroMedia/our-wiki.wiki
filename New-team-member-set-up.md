@@ -5,11 +5,13 @@ We recommend you create two separete directories one for your repos and another 
 ![Directory structure example](http://s11.postimg.org/oso4oqolf/Screenshot_3.png)
 
 ##Tools
-1. If you are on windows you need a better console we recomend [cmder](http://gooseberrycreative.com/cmder/)
-1. Install [Nodejs](https://nodejs.org/)
-2. Install bower  
+1. Install [git](https://git-scm.com/)  
+ **Important** if you are on windows make sure you select to the option to be able to use git from command promt too
+2. If you are on windows you need a better console we recomend [cmder](http://gooseberrycreative.com/cmder/)
+3. Install [Nodejs](https://nodejs.org/)
+4. Install bower  
     `npm install bower -g `
-3. Install gulp   
+5. Install gulp   
     `npm install gulp -g `
 
 
