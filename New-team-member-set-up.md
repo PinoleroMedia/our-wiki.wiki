@@ -13,7 +13,7 @@ We recommend you create two separete directories one for your repos and another 
     `npm install bower -g `
 5. Install gulp   
     `npm install gulp -g `
-
+6. You may use the text editor you prefer, we normally use [sublime](http://www.sublimetext.com/) or [brackets](http://brackets.io/) for simple stuff and [visual studio community edition](https://www.visualstudio.com) + [PTVS](https://www.visualstudio.com/explore/python-vs) for complex stuff because of breakpoints and other debugging capabilities that visual studio kindly offers for free
 
 ##For django projects
 1. Install [python v3.*](https://www.python.org/)  
