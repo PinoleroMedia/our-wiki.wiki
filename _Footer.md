@@ -1,0 +1,1 @@
+![Pinolero Media Logo](http://s11.postimg.org/oknmpr7cv/Logo_pinoleromedia_perfil_180x180.png)
