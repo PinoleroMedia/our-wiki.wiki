@@ -11,8 +11,7 @@
 ##For django projects
 1. Install [python v3.*](https://www.python.org/)  
 2. Install [virtualenv](https://virtualenv.pypa.io/en/latest/installation.html)
-3. Install [virtualenv wrapper](https://virtualenvwrapper.readthedocs.org/en/latest/install.html)  
-   for [windows](https://github.com/davidmarble/virtualenvwrapper-win/)
+3. Install [virtualenv wrapper](https://virtualenvwrapper.readthedocs.org/en/latest/install.html)  if you use windows use this [link](https://github.com/davidmarble/virtualenvwrapper-win/)
 
 ##Pinolero Media Admin task
 
