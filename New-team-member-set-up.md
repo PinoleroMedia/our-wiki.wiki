@@ -1,7 +1,11 @@
 # New member tasks
 
 ##Tools
-1. Install [Nodejs](https://nodejs.org/) 
+1. Install [Nodejs](https://nodejs.org/)
+2. Install bower 
+    npm install bower -g 
+3. Install gulp 
+    npm install gulp -g 
 
 ##For django projects
 
