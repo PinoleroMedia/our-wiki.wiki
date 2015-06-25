@@ -1,5 +1,8 @@
 # New member tasks
 
+## Directories
+We recommend you create two separete directories one for your repos and another one for your virtual envs we role like this:
+![Directory structure example](http://s11.postimg.org/oso4oqolf/Screenshot_3.png)
 ##Tools
 1. Install [Nodejs](https://nodejs.org/)
 2. Install bower  
