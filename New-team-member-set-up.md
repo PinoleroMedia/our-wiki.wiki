@@ -1,4 +1,8 @@
 # New member tasks
+
+##Tools
+1. Install [Nodejs](https://nodejs.org/) 
+
 ##For django projects
 
 # Pinolero Media Admin task
